@@ -53,6 +53,8 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
 .pb-steps li{counter-increment:p;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;display:grid;gap:2px}
 .pb-steps li::before{content:counter(p);font-weight:800;font-size:1.3rem;line-height:1}
 .pb-steps b{font-size:1rem}.pb-steps span{font-size:.9rem;color:#FBEAE6}
+.pb-dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.pb-dl a{background:#fff;color:#8C2B2B;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:9px}.pb-dl a::before{content:"⬇ "}
+.pb-end{margin-top:8px}
 .zip{font-weight:700;color:var(--c);text-decoration:none;padding:9px 14px;border:1.5px dashed var(--c);border-radius:9px}
 /* videos */
 #videos{margin-bottom:40px;scroll-margin-top:20px}#courses{scroll-margin-top:20px}
@@ -86,17 +88,6 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
   <h1>Narrated course websites</h1>
   <p class="lead">Each course is built from its syllabus and textbook and supports classroom teaching. The websites complement classes, attendance and in-class activities.</p>
 
-  <section class="pilotbox" aria-labelledby="pilot-h">
-    <div class="pb-head"><span class="pb-tag">Pilot only</span><h2 id="pilot-h">These websites are a pilot, ready to move into Moodle</h2></div>
-    <p>The public links on this page are for the pilot review only. Every course can be downloaded as a ZIP file, imported into Moodle and set as the course's main reading page. Inside Moodle, all the interactive features work for every enrolled student, and Moodle handles their sign-in.</p>
-    <ol class="pb-steps">
-      <li><b>Download</b><span>the course ZIP from its card below</span></li>
-      <li><b>Upload</b><span>to Moodle as a File resource</span></li>
-      <li><b>Unzip</b><span>inside Moodle</span></li>
-      <li><b>Set main file</b><span>index.html as the main reading page</span></li>
-    </ol>
-  </section>
-
   <div class="cols">
     <div class="col-main">
   <h2 class="sec" id="courses">The courses</h2>
@@ -114,7 +105,7 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <p class="note"><b>Why this course looks different.</b> It is an AI course, so its design feels like the AI chatbots and online courses students already use. In the pilot we wanted to give them that experience and hold their attention.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>In-class votes &amp; activities</li><li>Tools lab</li><li>Case studies</li><li>Projects</li><li>Exam review</li><li>Micro-credentials mapped to syllabus</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ged102-ai-in-modern-life/">Open the course →</a><a class="zip" href="https://github.com/nadiamek-tech/ged102-ai-in-modern-life/archive/refs/heads/main.zip">Download ZIP for Moodle</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ged102-ai-in-modern-life/">Open the course →</a></div>
       </div>
     </section>
 
@@ -129,7 +120,7 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <p class="note"><b>Why the design differs.</b> This course is data and math based, so it follows the board-style design of the math courses: formulas decoded step by step and worked answers.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Simulators</li><li>Writing pad</li><li>Excel &amp; Power BI labs</li><li>Practice with unlock</li><li>Micro-credentials mapped to syllabus</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/GED106_Lectures/">Open the course →</a><a class="zip" href="https://github.com/nadiamek-tech/GED106_Lectures/archive/refs/heads/main.zip">Download ZIP for Moodle</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/GED106_Lectures/">Open the course →</a></div>
       </div>
     </section>
 
@@ -144,7 +135,7 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <p class="note"><b>Why the design differs.</b> This is a math course, so the design follows the board: formulas decoded step by step, worked answers in board style, a writing pad and a calculator.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Board-style answers</li><li>Formula decoding</li><li>Writing pad</li><li>Scientific calculator</li><li>Practice with unlock</li><li>Live board</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/MTH105/">Open the course →</a><a class="zip" href="https://github.com/nadiamek-tech/MTH105/archive/refs/heads/main.zip">Download ZIP for Moodle</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/MTH105/">Open the course →</a></div>
       </div>
     </section>
 
@@ -158,7 +149,7 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <p>Students turn an idea into a tested venture concept, with a guide for each part of their project report and poster.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Interactive frameworks</li><li>Project guides</li><li>Report builder</li><li>Poster builder</li><li>Entrepreneur toolkit</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT141/">Open the course →</a><a class="zip" href="https://github.com/nadiamek-tech/ENT141/archive/refs/heads/main.zip">Download ZIP for Moodle</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT141/">Open the course →</a></div>
       </div>
     </section>
 
@@ -172,7 +163,7 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <p>Students build a prototype, test it and pitch it to investors, with a guided builder for each deliverable.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Venture studio</li><li>Prototype helper</li><li>Pitch deck builder</li><li>Report lab</li><li>Entrepreneur toolkit</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT142/">Open the course →</a><a class="zip" href="https://github.com/nadiamek-tech/ENT142/archive/refs/heads/main.zip">Download ZIP for Moodle</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT142/">Open the course →</a></div>
       </div>
     </section>
 
@@ -231,10 +222,29 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
     </div>
   </section>
 
+
   <section class="feature" style="--c:#8C2B2B" aria-labelledby="cb-h">
     <h2 class="sec" id="cb-h">Build a lecture from your own syllabus</h2>
     <p class="what-lead">Professors can start from their own syllabus and build a narrated lecture in the same style as these courses.</p>
     <a class="cta" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Open the Course Builder →</a>
+  </section>
+
+  <section class="pilotbox pb-end" aria-labelledby="pilot-h">
+    <div class="pb-head"><span class="pb-tag">Pilot only</span><h2 id="pilot-h">These websites are a pilot, ready to move into Moodle</h2></div>
+    <p>The public links on this page are for the pilot review only. Every course can be downloaded as a ZIP file, imported into Moodle and set as the course's main reading page. Inside Moodle, all the interactive features work for every enrolled student, and Moodle handles their sign-in.</p>
+    <ol class="pb-steps">
+      <li><b>Download</b><span>the course ZIP below</span></li>
+      <li><b>Upload</b><span>to Moodle as a File resource</span></li>
+      <li><b>Unzip</b><span>inside Moodle</span></li>
+      <li><b>Set main file</b><span>index.html as the main reading page</span></li>
+    </ol>
+      <div class="pb-dl">
+      <a href="https://github.com/nadiamek-tech/ged102-ai-in-modern-life/archive/refs/heads/main.zip">GED 102 ZIP</a>
+      <a href="https://github.com/nadiamek-tech/GED106_Lectures/archive/refs/heads/main.zip">GED 106 ZIP</a>
+      <a href="https://github.com/nadiamek-tech/MTH105/archive/refs/heads/main.zip">MTH 105 ZIP</a>
+      <a href="https://github.com/nadiamek-tech/ENT141/archive/refs/heads/main.zip">ENT 141 ZIP</a>
+      <a href="https://github.com/nadiamek-tech/ENT142/archive/refs/heads/main.zip">ENT 142 ZIP</a>
+    </div>
   </section>
 
   <p class="foot">Nadia · Lecturer, General Education</p>

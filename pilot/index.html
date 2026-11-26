@@ -29,6 +29,14 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
 .steps b{font-size:1rem}.steps span{color:var(--muted);font-size:.9rem}
 .cta{display:inline-block;text-decoration:none;font-weight:700;color:#fff;background:var(--brand);padding:11px 18px;border-radius:9px}
 .sub{color:var(--muted);margin:-8px 0 16px}
+.feature{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:24px;margin-bottom:28px}
+.sen{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.sen>div{background:var(--bg);border-radius:12px;padding:14px 16px}
+.sen b{color:var(--c)}.sen ul{margin:8px 0 0;padding-left:18px;color:#2F3B48;font-size:.92rem}
+.mc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.mc>div{background:var(--bg);border-radius:12px;padding:14px 16px}.mc p{margin:6px 0 0;color:#2F3B48;font-size:.92rem}
+.tag{font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:#FDE7C8;color:#8A4B00;padding:3px 8px;border-radius:999px;vertical-align:middle;margin-left:6px}
+.note{background:color-mix(in srgb,var(--c) 7%,#fff);border:1px solid color-mix(in srgb,var(--c) 22%,#fff);border-radius:10px;padding:10px 12px;font-size:.9rem}
 /* videos */
 #videos{margin-bottom:40px;scroll-margin-top:20px}#courses{scroll-margin-top:20px}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
@@ -73,6 +81,32 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
     <a class="cta" href="#courses">Explore the five courses ↓</a>
   </section>
 
+  <section class="feature" style="--c:#1E6B7A" aria-labelledby="sen-h">
+    <h2 class="sec" id="sen-h">Learning supports for every learner (SEN)</h2>
+    <p class="what-lead">Every course has a <b>Learning supports</b> button on every page. Students choose what helps them; nothing is labelled, and the choice stays private on their device.</p>
+    <div class="sen">
+      <div><b>Reading</b><ul><li>Larger text</li><li>Readable font</li><li>Extra spacing</li><li>Read aloud</li><li>Key words first</li></ul></div>
+      <div><b>Vision &amp; comfort</b><ul><li>High contrast</li><li>Low-glare tint</li><li>Bigger numbers and formulas</li><li>Reduce motion</li></ul></div>
+      <div><b>Focus</b><ul><li>Focus mode</li><li>One thing at a time</li><li>One question at a time</li><li>Calm mode, no scores</li></ul></div>
+      <div><b>Guided learning</b><ul><li>Step-by-step solving</li><li>Catch-up steps after a missed class</li><li>Resume where I left off</li></ul></div>
+    </div>
+  </section>
+
+  <section class="feature" style="--c:#B45309" aria-labelledby="mc-h">
+    <h2 class="sec" id="mc-h">Micro-credentials mapped to the syllabus <span class="tag">Pilot</span></h2>
+    <p class="what-lead">We are also piloting free industry micro-credentials mapped directly to the course syllabus, week by week. Students earn recognised badges while they study, so they take the best out of each course and connect it to what industry needs. The course curriculum, credit hours and CLOs stay the same.</p>
+    <div class="mc">
+      <div><span class="code" style="color:#2563A8">GED 102 · AI in Modern Life</span><p>IBM SkillsBuild Artificial Intelligence Fundamentals · Google Generative AI Fundamentals · Microsoft AI concepts modules</p></div>
+      <div><span class="code" style="color:#1E7F4F">GED 106 · Data Literacy &amp; Visualization</span><p>IBM SkillsBuild Data Fundamentals · Microsoft Learn Power BI modules · Excel and Microsoft Forms skills</p></div>
+    </div>
+  </section>
+
+  <section class="feature" style="--c:#8C2B2B" aria-labelledby="cb-h">
+    <h2 class="sec" id="cb-h">Build a lecture from your own syllabus</h2>
+    <p class="what-lead">Professors can start from their own syllabus and build a narrated lecture in the same style as these courses.</p>
+    <a class="cta" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Open the Course Builder →</a>
+  </section>
+
   <section id="videos" aria-labelledby="vid-h">
     <h2 class="sec" id="vid-h">How the course tools work</h2>
     <p class="sub">Short walkthroughs, under 15 seconds each.</p>
@@ -100,9 +134,12 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <h3>AI in Modern Life</h3>
         <span class="lbl">Teaching approach</span>
         <p>Responsible AI use, learned by doing. Each week starts from an everyday AI moment, explains how it works, then students try real tools in class and judge the results.</p>
+        <span class="lbl">How it helps students</span>
+        <p>Students learn to use AI tools safely and judge their answers, a skill they need in every other course and at work.</p>
+        <p class="note"><b>Why this course looks different.</b> It is an AI course, so its design feels like the AI chatbots and online courses students already use. In the pilot we wanted to give them that experience and hold their attention.</p>
         <span class="lbl">Tools in this course</span>
-        <ul class="chips"><li>Narrated lectures</li><li>In-class votes &amp; activities</li><li>Tools lab</li><li>Case studies</li><li>Projects</li><li>Exam review</li><li>Free credentials</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ged102-ai-in-modern-life/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/ged102-ai-in-modern-life/week-02.html">Try a lecture</a></div>
+        <ul class="chips"><li>Narrated lectures</li><li>In-class votes &amp; activities</li><li>Tools lab</li><li>Case studies</li><li>Projects</li><li>Exam review</li><li>Micro-credentials mapped to syllabus</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ged102-ai-in-modern-life/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
       </div>
     </section>
 
@@ -113,9 +150,12 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <h3>Smart Decisions: Data Literacy &amp; Visualization</h3>
         <span class="lbl">Teaching approach</span>
         <p>Every topic moves from a real decision, to the concept, to a guided lab in Excel, Forms or Power BI, so students learn to collect, read and present data with evidence.</p>
+        <span class="lbl">How it helps students</span>
+        <p>Students leave able to collect, clean and chart data in Excel and Power BI, and to back a decision with evidence.</p>
+        <p class="note"><b>Why the design differs.</b> This course is data and math based, so it follows the board-style design of the math courses: formulas decoded step by step and worked answers.</p>
         <span class="lbl">Tools in this course</span>
-        <ul class="chips"><li>Narrated lectures</li><li>Simulators</li><li>Writing pad</li><li>Excel &amp; Power BI labs</li><li>Practice with unlock</li><li>Free credentials</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/GED106_Lectures/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/GED106_Lectures/week-03.html">Try a lecture</a></div>
+        <ul class="chips"><li>Narrated lectures</li><li>Simulators</li><li>Writing pad</li><li>Excel &amp; Power BI labs</li><li>Practice with unlock</li><li>Micro-credentials mapped to syllabus</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/GED106_Lectures/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
       </div>
     </section>
 
@@ -126,9 +166,12 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <h3>Introduction to Statistics</h3>
         <span class="lbl">Teaching approach</span>
         <p>Layered formula decoding. Each topic follows one path: definition, a real-life example, the formula read step by step, the board solution, then what the result means. Students solve first, then unlock the model answer.</p>
+        <span class="lbl">How it helps students</span>
+        <p>Students who fear math get a clear path for every formula and practise until they can solve it on their own, before the exam.</p>
+        <p class="note"><b>Why the design differs.</b> This is a math course, so the design follows the board: formulas decoded step by step, worked answers in board style, a writing pad and a calculator.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Board-style answers</li><li>Formula decoding</li><li>Writing pad</li><li>Scientific calculator</li><li>Practice with unlock</li><li>Live board</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/MTH105/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/MTH105/week-03.html">Try a lecture</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/MTH105/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
       </div>
     </section>
 
@@ -139,9 +182,11 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <h3>Innovation and Entrepreneurship 1</h3>
         <span class="lbl">Teaching approach</span>
         <p>Each lecture applies a textbook framework step by step to the students' own venture idea, so theory becomes a project deliverable week by week.</p>
+        <span class="lbl">How it helps students</span>
+        <p>Students turn an idea into a tested venture concept, with a guide for each part of their project report and poster.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Interactive frameworks</li><li>Project guides</li><li>Report builder</li><li>Poster builder</li><li>Entrepreneur toolkit</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT141/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/ENT141/week-03.html">Try a lecture</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT141/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
       </div>
     </section>
 
@@ -152,9 +197,11 @@ h2.sec{font-size:1.15rem;margin:0 0 14px}
         <h3>Innovation and Entrepreneurship 2</h3>
         <span class="lbl">Teaching approach</span>
         <p>Studio-based labs. Each week is a hands-on session that moves the team's venture from prototype to testing to investor pitch, with a guided builder for each deliverable.</p>
+        <span class="lbl">How it helps students</span>
+        <p>Students build a prototype, test it and pitch it to investors, with a guided builder for each deliverable.</p>
         <span class="lbl">Tools in this course</span>
         <ul class="chips"><li>Narrated lectures</li><li>Venture studio</li><li>Prototype helper</li><li>Pitch deck builder</li><li>Report lab</li><li>Entrepreneur toolkit</li><li>Ask Me assistant</li><li>Learning supports</li></ul>
-        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT142/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/ENT142/week-05.html">Try a lecture</a></div>
+        <div class="acts"><a class="go" href="https://nadiamek-tech.github.io/ENT142/">Open the course →</a><a class="try" href="https://nadiamek-tech.github.io/Nadia/course-builder/">Build a lecture from your own syllabus</a></div>
       </div>
     </section>
 

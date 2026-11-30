@@ -92,7 +92,7 @@ window.COURSE = {
               ['Scenario 2 · real or AI? (4 marks)','Fewer than two steps','Steps without screenshots','All steps with screenshots and decisions','All steps, every fact checked, clear clues'],
               ['Advice and safeguard (2 marks)','No advice','Advice without a safeguard','Clear advice with one safeguard','Convincing advice with a practical, specific safeguard']] },
     { id:'quiz2', short:'Quiz 2', name:'Quiz 2', weight:10, week:'', clo:'3, 4', type:'Quiz · in class', covers:'Weeks 10–13: limits and bias, AI ethics, privacy, autonomous systems and work', submit:'', due:'2026-11-30 23:59', when:'Monday 30 November · in class, on paper', inclass:true,
-      brief:'An in-class paper quiz out of 10 on Weeks 10–13: 6 multiple-choice questions and 2 short answers. Revise each week’s Practise & remember section.' },
+      brief:'An in-class paper quiz out of 10 on Weeks 10–13: 8 multiple-choice questions, 4 true or false and 2 short answers, 30 minutes. Revise each week’s Practise & remember section.' },
     { id:'final', short:'Final', name:'Final Examination', weight:40, week:16, clo:'1–4', type:'Exam · lecture', covers:'All weeks (1–15)',
       submit:'', due:'', exam:true,
       brief:'A comprehensive exam on the whole course. It evaluates your understanding of everything covered during the term.' }

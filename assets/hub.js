@@ -38,7 +38,7 @@
     return `<span class="eyebrow">${esc(a.type)} · ${a.weight}% · CLO ${a.clo}</span><h3>${esc(a.name)}</h3>
       <dl class="facts"><div><dt>When</dt><dd>${esc(dueText(a))}</dd></div><div><dt>Covers</dt><dd>${esc(a.covers)}</dd></div><div><dt>Type</dt><dd>${esc(a.type)}</dd></div><div><dt>Weight</dt><dd>${a.weight}% of the course grade</dd></div></dl>
       <p>${esc(a.brief)}</p>${rubric(a)}
-      ${a.exam?`<div class="row"><a class="btn" href="exams.html#${a.id}">Exam details →</a>${a.id==='mid'?'<a class="btn ghost" href="review.html">Midterm review →</a>':''}</div>`
+      ${a.exam?`<div class="row"><a class="btn" href="exams.html#${a.id}">Exam details →</a>${a.id==='mid'?'<a class="btn ghost" href="review.html">Midterm review →</a>':a.id==='final'?'<a class="btn ghost" href="final-review.html">Final review →</a>':''}</div>`
         :actions(a)}`;
   }
   /* what a student can do for each assessment */

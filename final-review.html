@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Final Review · GED 102</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="assets/course.css?v=202612071230">
+<style>
+:root{--wk:#1F6F5C;--wk-soft:rgba(31,111,92,.10);--wk-d:#7FD3BA;--wk-soft-d:rgba(127,211,186,.14)}
+.scroll{overflow-x:auto}
+.formula{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-family:var(--f-display);font-weight:700}
+.formula span{border:1px solid var(--wk);background:var(--wk-soft);border-radius:999px;padding:6px 12px}
+.formula i{font-style:normal;color:var(--muted)}
+</style>
+</head>
+<body>
+<script src="assets/professor.js?v=202612071230"></script>
+<script src="assets/course-data.js?v=202612071230"></script>
+<script src="assets/credentials.js?v=202612071230"></script>
+<script src="assets/supports.js?v=202612071230"></script>
+<script src="assets/course.js?v=202612071230"></script>
+<script src="assets/kb.js?v=202612071230"></script>
+<script src="assets/search-index.js?v=202612071230"></script>
+<script src="assets/assistant.js?v=202612071230"></script>
+<script src="assets/onepage.js?v=202612071230"></script>
+<script>
+const {W,B}=Lecture;
+const FORMULA=`<div class="formula"><span>Define</span><i>→</i><span>Example</span><i>→</i><span>Benefit</span><i>→</i><span>Risk</span><i>→</i><span>Human oversight</span></div>`;
+const T14=`<div class="scroll"><table class="tbl"><thead><tr><th></th><th>Week 1</th><th>Week 2</th><th>Week 3</th><th>Week 4</th></tr></thead><tbody>
+<tr><td>Question</td><td>What is AI?</td><td>Where did it come from?</td><td>How does it work?</td><td>Who does it affect?</td></tr>
+<tr><td>Key idea</td><td>Narrow AI, not general</td><td>Hype, winters, springs</td><td>Learning from data</td><td>Impact depends on choices</td></tr>
+<tr><td>Key terms</td><td>ANI/AGI, Turing Test</td><td>Dartmouth, AI winter, deep learning</td><td>ML types, transformer, RLHF</td><td>Bias, equity, filter bubble</td></tr>
+<tr><td>Key example</td><td>Chess vs tea-making</td><td>Deep Blue vs AlphaGo</td><td>Spam filter, ChatGPT</td><td>COMPAS, ATMs</td></tr></tbody></table></div>`;
+const T57=`<div class="scroll"><table class="tbl"><thead><tr><th></th><th>Education (Wk 5)</th><th>Healthcare (Wk 6)</th><th>Finance (Wk 7)</th></tr></thead><tbody>
+<tr><td>Main AI use</td><td>Tutoring, feedback, admin</td><td>Diagnosis, drug discovery, care</td><td>Fraud, credit, trading, advice</td></tr>
+<tr><td>Type of AI</td><td>LLMs (language)</td><td>Image models, prediction</td><td>Anomaly detection, prediction</td></tr>
+<tr><td>Biggest benefit</td><td>Personal learning at scale</td><td>Earlier, faster detection</td><td>Speed, lower cost, access</td></tr>
+<tr><td>Biggest risk</td><td>Integrity, over-reliance</td><td>Wrong or biased diagnosis</td><td>Systemic and herding risk</td></tr>
+<tr><td>Case study</td><td>AI detector bias</td><td>Epic Sepsis Model</td><td>Flash Crash / Knight Capital</td></tr>
+<tr><td>Human role</td><td>Teacher + student judge</td><td>Clinician decides</td><td>Risk and compliance oversight</td></tr></tbody></table></div>`;
+
+const tb=(cols,rows)=>`<div class="scroll"><table class="tbl"><thead><tr><th></th>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const T89=tb(['Art and creativity (Wk 8)','Architecture and design (Wk 9)'],[
+ ['Key question','Can a machine create?','Who designs: the architect or the algorithm?'],
+ ['Key ideas','Lovelace test · Boden’s three types · GANs · prompts','Parametric design · generative design · trade-offs'],
+ ['Human role','Idea, choice, authorship','Set goals and constraints, choose the option'],
+ ['Main risk','Fakes, copyright, credit','A picture is not yet a buildable design'],
+ ['Cases','Christie’s portrait 2018 · art prize 2022 · copyright','Museum of the Future · Autodesk MaRS · Zaha Hadid']]);
+const T1012=tb(['Limits (Wk 10)','Ethics (Wk 11)','Privacy (Wk 12)'],[
+ ['Key question','What can’t AI do?','How should AI behave?','Who controls our data?'],
+ ['Key ideas','Narrow AI · bias stages · black box · XAI','Six principles · risk levels','Data trail · inference · leaks · consent'],
+ ['Key terms','Gray eminences · algocracy · automated unconsciousness','Fairness, reliability, privacy, inclusiveness, transparency, accountability','Re-identification · fingerprinting · PDPL'],
+ ['Rule or law','—','EU AI Act 2024 · UAE AI Charter 2024','UAE PDPL (Decree-Law 45 of 2021)'],
+ ['Cases','Dutch benefits · A-level grades 2020','Tay 2016 · Uber crash 2018','Samsung 2023 · Italy 2023']]);
+const T1315=tb(['Autonomy and work (Wk 13)','Collaboration (Wk 14)','The future (Wk 15)'],[
+ ['Key question','Will AI take my job?','How do humans and AI work best together?','What future do we choose?'],
+ ['Key ideas','SAE levels 0–5 · tasks before jobs','Augmentation · centaurs · jagged frontier','Hopes vs fears · governance · being human'],
+ ['Key numbers','WEF 2025: +170 M, −92 M, net +78 M','Copilot: 55.8% faster · consultants: +12.2%, 25.1% faster, 40% better','AGI: no agreed timeline'],
+ ['Human role','Lifelong learning, new skills','Own the goal, check the facts','Keep values and responsibility'],
+ ['Cases','Finland basic income · jobs report','Programmers · consultants','Bletchley 2023 · UAE Strategy 2031']]);
+const CARDS=[
+ ['Lovelace test','A machine is creative only if it makes something new, surprising and valuable that its designers cannot explain'],
+ ['Exploratory creativity','Pushing an existing style further'],['Combinational creativity','Joining ideas that do not usually go together'],['Transformational creativity','Breaking a rule so a new style becomes possible'],
+ ['GAN','Generator makes fakes, discriminator judges them; both improve'],['Parametric design','Rules and parameters: change one value, the design updates'],['Generative design','Goals and constraints in, many options out, the architect chooses'],['Best trade-off','An option no other option beats on every goal'],
+ ['Narrow AI','Good at one task, no common sense'],['Gray eminences','Hidden systems that steer our choices'],['Algocracy','Rule by algorithms instead of human judgement'],['Automated unconsciousness','People stop questioning automated outputs'],
+ ['Bias stages','Data · labels · goal · model · use'],['Black box','Accurate, but its reasons cannot be read'],['Explainable AI (XAI)','Tools that show which inputs mattered, e.g. heat maps'],
+ ['Six principles','Fairness, reliability and safety, privacy and security, inclusiveness, transparency, accountability'],['EU AI Act levels','Banned · high · limited · minimal risk'],
+ ['Inference','AI works out things you never shared'],['Re-identification','Matching “anonymous” data back to a person'],['UAE PDPL','Decree-Law 45 of 2021: consent, clear purpose, your data rights'],
+ ['SAE levels','0 no automation → 2 partial (most cars) → 4 limited areas → 5 anywhere'],['Tasks before jobs','Automation replaces tasks first (Kaplan)'],['Universal basic income','A regular payment to all, tested in Finland 2017–2018'],
+ ['Augmentation','AI extends human thinking instead of replacing it'],['Centaur','Human and computer playing as one team'],['Jagged frontier','AI is strong on some tasks, weak on similar-looking ones'],
+ ['AGI','AI matching humans on most tasks; speculative, no agreed timeline'],['Bletchley Declaration','2023 international agreement on frontier AI safety']];
+const TL=[['1843','Lovelace: machines only follow orders'],['1956','Dartmouth: AI is named'],['2014','GANs invented'],['2016','Tay chatbot fails'],['2017','UAE appoints the first AI minister · Finland basic income trial'],['2018','Christie’s sells a GAN portrait · Uber self-driving crash'],['2020','UK A-level algorithm'],['2021','UAE PDPL · UNESCO AI ethics'],['2022','AI image wins an art prize · Museum of the Future opens'],['2023','Samsung leak · Italy pauses ChatGPT · Bletchley Declaration'],['2024','EU AI Act · UAE AI Charter'],['2025','WEF Future of Jobs report']];
+const TLH=`<div class="scroll"><table class="tbl"><tbody>${TL.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('')}</tbody></table></div>`;
+Lecture.mount({
+  id:'frev', week:'1–15', clo:'1–4', short:'Final review · Weeks 1–15',
+  title:'Final Review',
+  meta:'Weeks 1–15 · Final exam 40%',
+  scenes:[
+  { nav:'How to revise', title:'How to revise for the final', kind:'review',
+    narration:[
+     `The final exam covers <strong>all weeks (1–15)</strong> and is worth <strong>40%</strong>. Most marks come from Weeks 8–15, which were not in the midterm.`,
+     B.exam(`<b>The answer formula</b> still works for every question: define, give an example, a benefit, a risk, and finish with human oversight.`),
+     `<ul><li><b>Revise</b> the four tables and the timeline.</li><li><b>Self-test</b> with the flashcards.</li><li><b>Practise</b> the questions aloud, then try the mixed quiz.</li></ul>`],
+    fig:{label:`The answer formula`, html:FORMULA} },
+  { nav:'Weeks 1–7', title:'Weeks 1–7 in two tables', kind:'review', wide:true,
+    narration:[`A quick refresh of the midterm topics. Cover a column and test yourself.`],
+    fig:{label:`Foundations and applications`, html:T14+'<div style="height:14px"></div>'+T57} },
+  { nav:'Weeks 8–9', title:'Creativity and design', kind:'review', wide:true,
+    narration:[`Two fields, one idea: AI generates, the human chooses.`],
+    fig:{label:`Art · Architecture`, html:T89} },
+  { nav:'Weeks 10–12', title:'Limits, ethics and privacy', kind:'review', wide:true,
+    narration:[`These three weeks answer one question: when should we trust AI?`],
+    fig:{label:`Limits · Ethics · Privacy`, html:T1012} },
+  { nav:'Weeks 13–15', title:'Work, collaboration and the future', kind:'review', wide:true,
+    narration:[`From “will AI take my job?” to “what kind of future do we choose?”`],
+    fig:{label:`Work · Collaboration · Future`, html:T1315} },
+  { nav:'Timeline', title:'Key dates and cases', kind:'review',
+    narration:[`Link each date to its week. You do not need exact dates; you need the story each case tells.`],
+    fig:{label:`From 1843 to 2025`, html:TLH} },
+  { nav:'Five themes', title:'Five themes that link the whole course', kind:'review',
+    narration:[B.exam(`For any scenario, ask which of these themes it shows. Most questions touch two or three.`)],
+    fig:{label:`Click each theme`, build:el=>W.picker(el,{'Themes':[
+      [`1 · Bias`,`Data and labels carry the past: hiring, faces, credit, A-level grades.`],
+      [`2 · Transparency`,`Black boxes need explanations people can check and challenge.`],
+      [`3 · Privacy`,`Consent and clear purpose; AI can infer what you never shared.`],
+      [`4 · Accountability`,`A named human answers for the system: Uber crash, Dutch benefits.`],
+      [`5 · Augmentation`,`AI extends people; humans own the goal and the final decision.`]]})} },
+  { nav:'Flashcards', title:'Key terms · Weeks 8–15', kind:'review', wide:true,
+    narration:[`Read the cards, then switch on <strong>Self-test</strong>. For Weeks 1–7, use the cards in the midterm review.`],
+    fig:{label:`${CARDS.length} key terms`, build:el=>W.flashcards(el,CARDS)} },
+  { nav:'Practice questions', title:'Practice questions · Weeks 8–15', kind:'review',
+    narration:[`Answer without notes, on paper or aloud. Then open the hint and compare.`],
+    fig:{label:`Eight questions`, build:el=>W.practice(el,[
+      {type:'short',q:`Explain Boden’s three types of creativity, with one example of your own for each.`,hint:`Exploratory pushes a style; combinational joins ideas; transformational breaks a rule.`},
+      {type:'short',q:`How is generative design different from drawing a building by hand?`,hint:`The designer sets goals and constraints; the computer generates and tests many options; the designer chooses.`},
+      {type:'apply',q:`A school uses an AI to predict which students will fail. Name two stages where bias could enter.`,hint:`Data (past results of some groups), labels, goal, model, use; give a reason for each.`},
+      {type:'apply',q:`A shopping app predicts that a customer is pregnant from her purchases. Which privacy issue is this, and why does it matter?`,hint:`Inference: information she never shared; consent and purpose.`},
+      {type:'discuss',q:`Should an AI decide who receives government support? Use one principle and one case.`,hint:`Accountability, transparency; Dutch benefits case; human review and appeal.`},
+      {type:'apply',q:`Pick a job you want. Which tasks could AI automate, augment, or not touch?`,hint:`Routine tasks go first; judgement, care and creativity stay human; tasks before jobs.`},
+      {type:'discuss',q:`Use the jagged frontier to explain why AI helped some consultants but hurt others.`,hint:`Inside the frontier: faster and better; outside: worse because people trusted wrong answers.`},
+      {type:'essay',q:`Is the future of AI more hopeful or more worrying? Give one hope, one fear and one way to govern it.`,hint:`Science and health vs deepfakes and surveillance; EU AI Act, Bletchley, UAE Strategy; human values.`}])} },
+  { nav:'Mixed quiz', title:'Mixed quiz · Weeks 1–15', kind:'check',
+    narration:[`Twelve questions across the course. Note the ones you miss and revisit that week.`],
+    fig:{label:`Twelve questions`, build:el=>W.quiz(el,[
+      {q:`An AI makes a painting in a style nobody has seen before, breaking old rules. This is closest to…`,o:[`exploratory creativity`,`combinational creativity`,`transformational creativity`,`a GAN error`],a:2,why:`Week 8: breaking a rule.`},
+      {q:`An architect asks software for 500 layouts that meet daylight and cost goals. This is…`,o:[`parametric drawing by hand`,`generative design`,`a concept image`,`a black box`],a:1,why:`Week 9: goals in, options out.`},
+      {q:`A voice assistant works well for one accent but often fails for others. The most likely cause is…`,o:[`missing groups in the training data`,`a slow internet connection`,`too much transparency`,`a privacy law`],a:0,why:`Week 10: data bias.`},
+      {q:`A company says “the algorithm decided” and nobody takes responsibility. Which principle is missing?`,o:[`Inclusiveness`,`Accountability`,`Reliability`,`Privacy`],a:1,why:`Week 11.`},
+      {q:`A chatbot that tells users it is an AI follows which EU AI Act idea?`,o:[`a ban`,`transparency for limited-risk systems`,`high-risk testing`,`no rules`],a:1,why:`Week 11: limited risk means transparency duties.`},
+      {q:`An “anonymous” data set is combined with a public one and reveals names. This is…`,o:[`encryption`,`re-identification`,`consent`,`augmentation`],a:1,why:`Week 12.`},
+      {q:`A car that drives itself only on mapped city streets, with no driver needed there, is SAE level…`,o:[`2`,`3`,`4`,`5`],a:2,why:`Week 13: limited areas.`},
+      {q:`AI usually affects jobs by…`,o:[`removing whole professions overnight`,`changing tasks first`,`only affecting factory work`,`creating no new jobs`],a:1,why:`Week 13: Kaplan.`},
+      {q:`A doctor uses AI to scan images faster but makes the final diagnosis herself. This is…`,o:[`automation`,`augmentation`,`algocracy`,`AGI`],a:1,why:`Week 14.`},
+      {q:`Why can relying on AI make work worse on some tasks?`,o:[`AI is always slower`,`its abilities are uneven, and people trust wrong answers`,`AI refuses hard tasks`,`humans forget to save files`],a:1,why:`Week 14: jagged frontier.`},
+      {q:`Which statement about AGI is most accurate?`,o:[`It exists in today’s chatbots`,`Experts disagree on whether and when it will arrive`,`It is banned by the EU`,`It arrived in 2016`],a:1,why:`Week 15.`},
+      {q:`Machine learning learns rules from…`,o:[`a programmer’s if-then list`,`data and examples`,`the internet only`,`nothing`],a:1,why:`Week 1 refresh.`}])} },
+  { nav:'Before the final', title:'Before the final', kind:'review',
+    narration:[
+     `<ul><li><b>Revise:</b> the tables, timeline and five themes.</li><li><b>Practise:</b> the eight questions with a partner.</li><li><b>Remember the formula:</b> define → example → benefit → risk → human oversight.</li></ul>`,
+     `Questions? Bring them to office hours before the exam.`] }
+  ]
+});
+</script>
+</body>
+</html>
